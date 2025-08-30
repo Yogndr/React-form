@@ -15,3 +15,6 @@ input.invalid {
   font-size: 0.9rem;
   margin: 3px 0 8px;
 }
+input.valid{
+  border-color: green;
+}
